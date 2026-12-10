@@ -202,3 +202,7 @@ Braude College of Engineering, Israel
 ## License
 
 This software is distributed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## Display controls (v0.2.1 preview)
+
+Use Display size (Auto or 75–200%) and Fit to adjust the interface. The two ranking editors have independent horizontal and vertical scrollbars; the whole interface also scrolls when needed. Window resizing does not continually change the selected scale. Input, calculated results and CSV export are retained during zoom. The numerical implementation in preference_core.py is unchanged. Maintainers can download the standalone EXE from a draft release after automated tests; the published version is unchanged pending acceptance.
