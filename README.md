@@ -6,11 +6,11 @@ Preference Chain is a Python-based implementation of a preference-distance calcu
 
 The software supports comparing two preference rankings using a cosine-based similarity measure and a normalized angular distance. It is associated with the research methodology presented by Vanacore, Marmor, and Bashkansky (2019).
 
-**Current version:** v0.2.0 — Research Preview
+**Current version:** v0.2.1 — Research Preview
 
 ## Download for Windows
 
-**[Download PreferenceChain.exe — Windows application](https://github.com/YarivMarmor/Preference-Chain/releases/download/v0.2.0-preview/PreferenceChain.exe)**
+**[Download PreferenceChain.exe — Windows application](https://github.com/YarivMarmor/Preference-Chain/releases/download/v0.2.1-preview/PreferenceChain.exe)**
 
 Preference Chain runs as a standalone Windows application. No installation of Python, Jupyter, or Microsoft Excel is required.
 
@@ -159,7 +159,7 @@ The repository includes example preference-distance matrices derived from the or
 
 ## Research Preview — scope and limitations
 
-**Version 0.2.0 is a research preview.**
+**Version 0.2.1 is a research preview.**
 
 The current release implements the pairwise preference-distance calculation from the original VBA tool.
 
@@ -205,4 +205,4 @@ This software is distributed under the MIT License. See the [LICENSE](LICENSE) f
 
 ## Display controls (v0.2.1 preview)
 
-Use Display size (Auto or 75–200%) and Fit to adjust the interface. The two ranking editors have independent horizontal and vertical scrollbars; the whole interface also scrolls when needed. Window resizing does not continually change the selected scale. Input, calculated results and CSV export are retained during zoom. The numerical implementation in preference_core.py is unchanged. Maintainers can download the standalone EXE from a draft release after automated tests; the published version is unchanged pending acceptance.
+Use Display size (Auto or 75–200%) and Fit to adjust the interface. The two ranking editors have independent horizontal and vertical scrollbars; the whole interface also scrolls when needed. Window resizing does not continually change the selected scale. Input, calculated results and CSV export are retained during zoom. The numerical implementation in preference_core.py is unchanged. The updated standalone EXE passed automated tests and owner acceptance testing and is publicly available.
